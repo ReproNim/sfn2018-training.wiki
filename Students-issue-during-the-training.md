@@ -11,7 +11,8 @@ It would be good to list of all issues participants experienced during the cours
 ## Reproducibility Basics
 0. **takes 4h instead of 1:45**
 
-no known solution
+~~no known solution~~
+proposed solution: do not divert into trying (and fail due to lack of time) to explain "git push"/collaborative workflows and other beauties of git
 
 1. **`man` was not working (man: nothing appropriate)**
 

@@ -2,14 +2,16 @@ It would be good to list of all issues participants experienced during the cours
 
 ## VM
 1. **Some OSX people (with good laptops) were complaining that the VM was working very slow.**
+
 ping @satra
 
 
 ## Reproducibility Basics
-0. ** takes 4h instead of 1:45 **
+0. **takes 4h instead of 1:45**
+
 no known solution
 
-1. ** `man` was not working (man: nothing appropriate)**
+1. **`man` was not working (man: nothing appropriate)**
 run `sudo mandb`
 
 2. ** can't find datalad**

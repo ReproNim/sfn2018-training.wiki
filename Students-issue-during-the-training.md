@@ -3,8 +3,10 @@ It would be good to list of all issues participants experienced during the cours
 ## VM
 1. **Some OSX people (with good laptops) were complaining that the VM was working very slow.**
 
-ping @satra
-
+- Shutdown the VM
+- Click on Settings -> Display
+- Enable 3D acceleration
+- Change Video RAM to 128 MB
 
 ## Reproducibility Basics
 0. **takes 4h instead of 1:45**

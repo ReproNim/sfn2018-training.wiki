@@ -91,3 +91,5 @@ datalad refuses to run when there are already some unsaved "datalad modification
 you can also run `datalad run --explicite` (so datalad knows what to do, but previous modifications still present)
 
 ## Statistics
+
+1. **half of the group didn't have experience with jupyter notebook** 

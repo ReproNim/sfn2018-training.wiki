@@ -1,5 +1,13 @@
 It would be good to list of all issues participants experienced during the course before we forget. If possible, we should add solution, comments or anything.
 
+## General issues and suggestions
+1. **more connections between components, full data analysis**
+
+2. **IMO (dj) we should provide more suggestions what people (often young scientist) can try to change in preparing protocols, scanner standards, HPC software, etc.**
+
+3. **Gordon presentation was very useful!!**
+
+
 ## VM
 1. **Some OSX people (with good laptops) were complaining that the VM was working very slow.**
 
@@ -39,6 +47,10 @@ too many people downloading at the same time?
 6. **people can't build fsl image**
 
 too many people doing the same thing; just use the image that is already in the VM
+
+7. ** qst. about containers vs images**
+
+think about better explanation
  
 
 ## FAIR Data
@@ -54,10 +66,22 @@ you have to remove  participants.tsv~
 
 you can just ignore
 
+4. **BIDS part confusing, people asked for extra session about data converter**
+
+Satra had the heudiconv presentation
 
 ## Data Processing
 
 1. **error when `datalad containers-add` (no dataset found)**
 you are probably outside dotalad repo
+
+2. **reproin** part too fast or to complex (?)**
+
+requires review the following day (?) 
+
+3. **should we have an example how to control sensitive data?**
+
+just to show ht git-annex/ datalad can help controlling your data and publishing only subset.
+Dave Kennedy gave a nice example of using it when you publish a paper (i.e. convincing people that they can share the data without worrying about publishing sensitive data)
 
 ## Statistics

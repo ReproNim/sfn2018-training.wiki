@@ -8,6 +8,8 @@ It would be good to list of all issues participants experienced during the cours
 - Enable 3D acceleration
 - Change Video RAM to 128 MB
 
+2. **remind how to copy paste from presentations**
+
 ## Reproducibility Basics
 0. **takes 4h instead of 1:45**
 

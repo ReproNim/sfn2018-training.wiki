@@ -57,4 +57,7 @@ you can just ignore
 
 ## Data Processing
 
+1. **error when `datalad containers-add` (no dataset found)**
+you are probably outside dotalad repo
+
 ## Statistics

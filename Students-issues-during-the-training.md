@@ -84,8 +84,10 @@ requires review the following day (?)
 just to show ht git-annex/ datalad can help controlling your data and publishing only subset.
 Dave Kennedy gave a nice example of using it when you publish a paper (i.e. convincing people that they can share the data without worrying about publishing sensitive data)
 
-4. ** error when datalad run (complain that the state is modified or something like this)**
+4. ** error when datalad run (unsaved modification present)**
 
 datalad refuses to run when there are already some unsaved "datalad modification". we failed yesterday to stash/reset the state, so we run `datalad save` first and it was fine. (@yarik any way of "stashing" it without instead of saving?) 
+
+you can also run `datalad run --explicite` (so datalad knows what to do, but previous modifications still present)
 
 ## Statistics

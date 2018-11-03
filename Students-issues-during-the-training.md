@@ -7,6 +7,15 @@ It would be good to list of all issues participants experienced during the cours
 
 3. **Gordon presentation was very useful!!**
 
+people really enjoyed it, they also liked the "small steps" approach, felt less hopeless
+
+4. **check copy/paste from all pdfs**
+
+5. **we need 2 days!**
+
+we proved it! it's pretty reproducible finding ;-) we even check with similar dataset (i.e. participants) and similar env/software (i.e. various locations and instructors)
+
+or we have to rethink the content 
 
 ## VM
 1. **Some OSX people (with good laptops) were complaining that the VM was working very slow.**
@@ -48,7 +57,7 @@ too many people downloading at the same time?
 
 too many people doing the same thing; just use the image that is already in the VM
 
-7. ** qst. about containers vs images**
+7. **qst. about containers vs images**
 
 think about better explanation
  
@@ -84,12 +93,16 @@ requires review the following day (?)
 just to show ht git-annex/ datalad can help controlling your data and publishing only subset.
 Dave Kennedy gave a nice example of using it when you publish a paper (i.e. convincing people that they can share the data without worrying about publishing sensitive data)
 
-4. ** error when datalad run (unsaved modification present)**
+4. **error when datalad run (unsaved modification present)**
 
-datalad refuses to run when there are already some unsaved "datalad modification". we failed yesterday to stash/reset the state, so we run `datalad save` first and it was fine. (@yarik any way of "stashing" it without instead of saving?) 
+datalad refuses to run when there are already some unsaved "datalad modification". we failed yesterday to stash/reset the state, so we run `datalad save` first and it was fine. 
 
 you can also run `datalad run --explicite` (so datalad knows what to do, but previous modifications still present)
 
 ## Statistics
 
 1. **half of the group didn't have experience with jupyter notebook** 
+
+2. **some exercise that people can type might be useful**
+
+we can use exercise2 plugin to include solution
